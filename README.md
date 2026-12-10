@@ -5,7 +5,7 @@
 ## Демонстрація онлайн
 
 Після публікації через GitHub Pages посилання матиме формат:
-`https://USERNAME.github.io/designer-portfolio/`
+https://ostapchuksnizhana815-svg.github.io/designer-portfolio/
 
 ## Використані технології та інструменти
 
